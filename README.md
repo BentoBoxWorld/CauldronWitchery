@@ -4,7 +4,7 @@
 [![Servers](https://download.bentobox.world/badge/CauldronWitchery/servers.svg)](https://download.bentobox.world/) [![Downloads](https://download.bentobox.world/badge/CauldronWitchery/downloads.svg)](https://download.bentobox.world/) [![Minecraft](https://download.bentobox.world/badge/CauldronWitchery/mc.svg)](https://download.bentobox.world/)
 
 [![Discord](https://img.shields.io/discord/272499714048524288.svg?logo=discord)](https://discord.bentobox.world)
-[![Build Status](https://ci.codemc.org/buildStatus/icon?job=BentoBoxWorld/CauldronWitchery)](https://ci.codemc.org/job/BentoBoxWorld/job/CauldronWitchery/)
+[![Build Status](https://ci.codemc.io/buildStatus/icon?job=BentoBoxWorld/CauldronWitchery)](https://ci.codemc.io/job/BentoBoxWorld/job/CauldronWitchery/)
 
 Add-on for BentoBox to provide ability to summon mobs with a magic for any BentoBox GameMode. 
 
@@ -22,7 +22,7 @@ If your language is not in the list, please contact to developers via Discord an
 Currently CauldronWitchery Addon is in **Beta stage**, so it may or may not contain bugs... a lot of bugs. Also it means, that some features are not working or implemented. 
 You can download it from [Release tab](https://github.com/BentoBoxWorld/CauldronWitchery/releases)
 
-Or you can try **nightly builds** where you can check and test new features that will be implemented in next release from [Jenkins Server](https://ci.codemc.org/job/BentoBoxWorld/job/CauldronWitchery/lastStableBuild/).
+Or you can try **nightly builds** where you can check and test new features that will be implemented in next release from [Jenkins Server](https://ci.codemc.io/job/BentoBoxWorld/job/CauldronWitchery/lastStableBuild/).
 
 If you like this addon but something is missing or is not working as you want, you can always submit an [Issue request](https://github.com/BentoBoxWorld/CauldronWitchery/issues) or get a support in Discord [BentoBox ![icon](https://avatars2.githubusercontent.com/u/41555324?s=15&v=4)](https://discord.bentobox.world)
 
