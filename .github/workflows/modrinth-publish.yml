@@ -76,5 +76,6 @@ jobs:
             purpur
           # Minecraft versions this release supports.
           game-versions: |-
+            26.4
             26.3
           files: target/CauldronWitchery-${{ github.event.release.tag_name || inputs.tag }}.jar
