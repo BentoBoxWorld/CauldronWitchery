@@ -3,7 +3,7 @@
 <!-- BentoBox stats badges: https://download.bentobox.world/admin (Badges tab) -->
 [![Servers](https://download.bentobox.world/badge/CauldronWitchery/servers.svg)](https://download.bentobox.world/) [![Downloads](https://download.bentobox.world/badge/CauldronWitchery/downloads.svg)](https://download.bentobox.world/) [![Minecraft](https://download.bentobox.world/badge/CauldronWitchery/mc.svg)](https://download.bentobox.world/)
 
-[![Discord](https://img.shields.io/discord/272499714048524288.svg?logo=discord)](https://discord.bentobox.world)
+[![Discord](https://discord.com/api/guilds/272499714048524288/widget.png?style=shield)](https://discord.bentobox.world)
 [![Build Status](https://ci.codemc.io/buildStatus/icon?job=BentoBoxWorld/CauldronWitchery)](https://ci.codemc.io/job/BentoBoxWorld/job/CauldronWitchery/)
 
 Add-on for BentoBox to provide ability to summon mobs with a magic for any BentoBox GameMode. 
